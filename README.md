@@ -27,9 +27,6 @@ It also appends a system-prompt section for Google sessions indicating native `g
 The package targets the [`pi`](https://github.com/badlogic/pi-mono/tree/main/packages/coding-agent) coding agent. Pi loads extensions from `~/.pi/agent/extensions/`, project `.pi/extensions/`, or via the `--extension` / `-e` CLI flag.
 
 ```bash
-# From npm (once published)
-pi install git:github.com/code-yeongyu/pi-google-google-search
-
 # From git
 pi install git:github.com/code-yeongyu/pi-google-google-search
 
@@ -45,8 +42,10 @@ After installation, restart pi or run `/reload` inside an interactive session.
 
 ## Development
 
+Use Node.js 22.19+ (22 or 24 in CI) and Bun 1.5.0. Only the lint and format checks require Bun; the extension and `npm test` do not.
+
 ```bash
-npm install
+npm ci
 npm test
 npm run typecheck
 npm run check
