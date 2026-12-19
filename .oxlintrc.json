@@ -7,10 +7,82 @@
 	"categories": {
 		"correctness": "error"
 	},
+	"env": {
+		"node": true
+	},
 	"rules": {
+		"dot-notation": "off",
+		"unicorn/prefer-node-protocol": "off",
+		"no-control-regex": "off",
+		"typescript/no-empty-interface": "off",
 		"prefer-const": "error",
 		"typescript/no-explicit-any": "error",
 		"typescript/no-non-null-assertion": "error",
-		"typescript/consistent-type-imports": "error"
-	}
+		"typescript/consistent-type-imports": "error",
+		"typescript/ban-ts-comment": ["error", { "ts-expect-error": true }],
+		"sort-imports": ["error", { "ignoreCase": true, "ignoreDeclarationSort": true }],
+		"no-duplicate-imports": ["error", { "allowSeparateTypeImports": true }],
+		"eqeqeq": ["error", "always", { "null": "ignore" }],
+		"array-callback-return": "error",
+		"default-case-last": "error",
+		"no-case-declarations": "error",
+		"no-cond-assign": ["error", "always"],
+		"no-constructor-return": "error",
+		"no-dupe-args": "error",
+		"no-else-return": "error",
+		"no-empty": "error",
+		"no-extra-label": "error",
+		"no-fallthrough": "error",
+		"no-label-var": "error",
+		"no-lone-blocks": "error",
+		"no-new-wrappers": "error",
+		"no-prototype-builtins": "error",
+		"no-regex-spaces": "error",
+		"no-return-assign": ["error", "always"],
+		"no-self-compare": "error",
+		"no-sequences": "error",
+		"no-template-curly-in-string": "error",
+		"no-throw-literal": "error",
+		"no-undef": "error",
+		"no-undef-init": "error",
+		"no-unexpected-multiline": "error",
+		"no-unneeded-ternary": "error",
+		"no-useless-concat": "error",
+		"no-var": "error",
+		"prefer-exponentiation-operator": "error",
+		"prefer-numeric-literals": "error",
+		"prefer-regex-literals": "error",
+		"prefer-rest-params": "error",
+		"prefer-template": "error",
+		"oxc/approx-constant": "error",
+		"oxc/no-accumulating-spread": "error",
+		"oxc/no-const-enum": "error",
+		"typescript/no-empty-object-type": ["error", { "allowInterfaces": "always" }],
+		"typescript/no-inferrable-types": "error",
+		"typescript/no-namespace": "error",
+		"typescript/no-redeclare": "error",
+		"typescript/no-unnecessary-type-assertion": "error",
+		"typescript/no-unnecessary-type-constraint": "error",
+		"typescript/no-unsafe-function-type": "error",
+		"typescript/no-useless-constructor": "error",
+		"typescript/prefer-enum-initializers": "error",
+		"typescript/prefer-for-of": "error",
+		"typescript/prefer-optional-chain": "error",
+		"unicorn/no-instanceof-array": "error",
+		"unicorn/no-static-only-class": "error",
+		"unicorn/no-useless-switch-case": "error",
+		"unicorn/prefer-array-flat-map": "error",
+		"unicorn/prefer-number-properties": "error"
+	},
+	"overrides": [
+		{
+			"files": ["test/**/*.test.ts"],
+			"plugins": ["typescript", "unicorn", "oxc", "vitest"],
+			"rules": {
+				"vitest/no-disabled-tests": "error",
+				"vitest/no-duplicate-hooks": "error",
+				"vitest/no-focused-tests": "error"
+			}
+		}
+	]
 }

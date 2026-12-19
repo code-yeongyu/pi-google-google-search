@@ -10,7 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Docs: install from GitHub (`pi install git:github.com/code-yeongyu/pi-google-google-search`).
-- CI uses Bun 1.4.4 (was 1.4.2).
+- Use Bun 1.5.0's built-in lint and format checks in place of Biome, and TypeScript 7.1.2's `tsc` in place of the native preview.
+- Update the development dependencies to Pi 1.10.0, Vitest 5.1.2 and `@types/node` 26.6.12. The extension's peer ranges are unchanged.
 
 ## [0.1.1] - 2026-09-24
 
